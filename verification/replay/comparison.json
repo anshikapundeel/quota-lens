@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "workload": "bench-http",
+  "profile": "burst24-every400ms-sha12000",
+  "comparable": true,
+  "tail_change": "lower_bucket",
+  "before": {
+    "seconds": 12.001789026,
+    "offered": 720,
+    "successful": 720,
+    "failed": 0,
+    "offered_per_second": 59.991056203390386,
+    "successes_per_second": 59.991056203390386,
+    "error_percent": 0,
+    "p99": {
+      "lower_ms": 80,
+      "upper_ms": 100
+    },
+    "observed_target_cpu_max": [
+      "25000 100000"
+    ],
+    "mechanism_windows": {
+      "target_quota_throttling": 6
+    }
+  },
+  "after": {
+    "seconds": 12.004262505,
+    "offered": 720,
+    "successful": 720,
+    "failed": 0,
+    "offered_per_second": 59.97869504270725,
+    "successes_per_second": 59.97869504270725,
+    "error_percent": 0,
+    "p99": {
+      "lower_ms": 8,
+      "upper_ms": 12
+    },
+    "observed_target_cpu_max": [
+      "max 100000"
+    ],
+    "mechanism_windows": {
+      "no_supported_cpu_signal": 6
+    }
+  }
+}

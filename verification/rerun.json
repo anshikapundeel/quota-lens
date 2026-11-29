@@ -1,0 +1,114 @@
+{
+  "cases": [
+    {
+      "case": "quota-1",
+      "expected_target_quota": true,
+      "observed_target_quota_windows": 6,
+      "slo_breach_windows": 1,
+      "sampling_windows": 6,
+      "report_summary": {
+        "seconds": 12.002939776,
+        "offered": 720,
+        "successful": 720,
+        "failed": 0,
+        "offered_per_second": 59.98530472006927,
+        "successes_per_second": 59.98530472006927,
+        "error_percent": 0,
+        "p99": {
+          "lower_ms": 32,
+          "upper_ms": 40
+        },
+        "observed_target_cpu_max": [
+          "25000 100000"
+        ],
+        "mechanism_windows": {
+          "target_quota_throttling": 6
+        }
+      },
+      "collector": {
+        "user_cpu_s": 0.0,
+        "system_cpu_s": 0.01,
+        "peak_rss_kib": 6140
+      }
+    },
+    {
+      "case": "unlimited-1",
+      "expected_target_quota": false,
+      "observed_target_quota_windows": 0,
+      "slo_breach_windows": 0,
+      "sampling_windows": 6,
+      "report_summary": {
+        "seconds": 12.003367943,
+        "offered": 720,
+        "successful": 720,
+        "failed": 0,
+        "offered_per_second": 59.98316500994057,
+        "successes_per_second": 59.98316500994057,
+        "error_percent": 0,
+        "p99": {
+          "lower_ms": 40,
+          "upper_ms": 50
+        },
+        "observed_target_cpu_max": [
+          "max 100000"
+        ],
+        "mechanism_windows": {
+          "no_supported_cpu_signal": 6
+        }
+      },
+      "collector": {
+        "user_cpu_s": 0.01,
+        "system_cpu_s": 0.01,
+        "peak_rss_kib": 6196
+      }
+    },
+    {
+      "case": "delayed-control",
+      "expected_target_quota": false,
+      "observed_target_quota_windows": 0,
+      "slo_breach_windows": 6,
+      "sampling_windows": 6,
+      "collector": {
+        "user_cpu_s": 0.0,
+        "system_cpu_s": 0.01,
+        "peak_rss_kib": 6180
+      }
+    }
+  ],
+  "paired_tail_changes": [
+    {
+      "trial": 1,
+      "change": "higher_bucket"
+    }
+  ],
+  "observer_check_single_pair": {
+    "observer_on": {
+      "offered": 720,
+      "successes": 720,
+      "p99_ms": 40.378
+    },
+    "observer_off": {
+      "offered": 720,
+      "successes": 720,
+      "p99_ms": 18.57
+    }
+  },
+  "checks": [
+    {
+      "check": "quota-1: quota classification 6/6",
+      "passed": true
+    },
+    {
+      "check": "unlimited-1: quota classification 0/6",
+      "passed": true
+    },
+    {
+      "check": "trial 1: before and after pass the comparison checks",
+      "passed": true
+    },
+    {
+      "check": "delayed control: baseline p99 breaches with no target quota finding",
+      "passed": true
+    }
+  ]
+}

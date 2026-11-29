@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "workload": "bench-http",
+  "interval_ns": 2000000000,
+  "host_hierarchy": true,
+  "scopes_leaf_first": [
+    "/docker/c74bd9e71e508e5cd1f92de4654d333263ed2acc4ab7ef27c77ef0ab58c20db6",
+    "/docker",
+    "/"
+  ],
+  "samples": [
+    {
+      "at": "2026-11-26T22:25:55.207313092Z",
+      "elapsed_ns": 118417,
+      "read_ns": 220500,
+      "node_cpu_some_us": 736749234,
+      "scopes": [
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 300053,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 1119,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 31108410887,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 653145544,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 32617486000,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_some_us": 736749234,
+          "runqueue_throttled_us": 0
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T22:25:57.210235134Z",
+      "elapsed_ns": 2003040542,
+      "read_ns": 827833,
+      "node_cpu_some_us": 736760333,
+      "scopes": [
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 460531,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 1279,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 31108812798,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 653153487,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 32618014000,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_some_us": 736760333,
+          "runqueue_throttled_us": 0
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T22:25:59.20851778Z",
+      "elapsed_ns": 4001323147,
+      "read_ns": 963791,
+      "node_cpu_some_us": 736767337,
+      "scopes": [
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 643595,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 1477,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 31109263425,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 653160009,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 32618438000,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_some_us": 736767337,
+          "runqueue_throttled_us": 0
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T22:26:01.210564449Z",
+      "elapsed_ns": 6003369773,
+      "read_ns": 273709,
+      "node_cpu_some_us": 736777325,
+      "scopes": [
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 810753,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 1974,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 31109736831,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 653168659,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 32618923000,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_some_us": 736777325,
+          "runqueue_throttled_us": 0
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T22:26:03.210045554Z",
+      "elapsed_ns": 8002850920,
+      "read_ns": 630000,
+      "node_cpu_some_us": 736785977,
+      "scopes": [
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 980070,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 2121,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 31110182633,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 653175566,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 32619441000,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_some_us": 736785977,
+          "runqueue_throttled_us": 0
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T22:26:05.208774513Z",
+      "elapsed_ns": 10001579880,
+      "read_ns": 590500,
+      "node_cpu_some_us": 736795088,
+      "scopes": [
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 1146088,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 2858,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 31110618669,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 653183898,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 32619880000,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_some_us": 736795088,
+          "runqueue_throttled_us": 0
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T22:26:07.211311292Z",
+      "elapsed_ns": 12004380922,
+      "read_ns": 1224500,
+      "node_cpu_some_us": 736803855,
+      "scopes": [
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 1292920,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 3084,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 31111329369,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_max": "max 100000",
+          "cpu_some_us": 653191527,
+          "runqueue_throttled_us": 0
+        },
+        {
+          "generation": 1,
+          "cpu": {
+            "usage_us": 32620617000,
+            "bandwidth": {
+              "periods": 0,
+              "throttled_periods": 0,
+              "throttled_us": 0
+            }
+          },
+          "cpu_some_us": 736803855,
+          "runqueue_throttled_us": 0
+        }
+      ]
+    }
+  ]
+}

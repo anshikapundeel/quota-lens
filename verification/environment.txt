@@ -1,0 +1,7 @@
+Host Darwin arm64
+Docker engine linux/aarch64 cgroup=2 cpus=10 driver=cgroupfs (kernel 7.0.14-linuxkit)
+Cached image nginx:1.27-alpine sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
+Source compiler go version go1.26.3 darwin/arm64
+Trials 3; SHA-256 rounds 12000; 24 requests every 400ms; 20s offered traffic
+Capture 12s at 2s intervals; 80ms p99 objective; 100 successes per window
+Quota 250m and unbounded; GOMAXPROCS=4 in both conditions
